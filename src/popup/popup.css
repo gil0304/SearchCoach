@@ -1,0 +1,159 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Kaku Gothic ProN',
+    'Hiragino Sans', Meiryo, sans-serif;
+  font-size: 13px;
+  color: #1f2328;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  background: #ffffff;
+}
+
+.popup {
+  padding: 14px 16px;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.popup-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.popup-section {
+  margin-bottom: 14px;
+}
+
+.popup-section-label {
+  font-size: 11px;
+  color: #6a737d;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.mode-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.mode-button {
+  padding: 8px 10px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  background: #f6f8fa;
+  cursor: pointer;
+  font-size: 12px;
+  text-align: center;
+  font-family: inherit;
+  color: #1f2328;
+}
+
+.mode-button:hover {
+  background: #eaeef2;
+}
+
+.mode-button.active {
+  background: #0969da;
+  color: #ffffff;
+  border-color: #0969da;
+}
+
+.toggle-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.toggle-row label {
+  flex: 1;
+  cursor: pointer;
+  font-size: 12.5px;
+}
+
+.toggle-row input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.stats {
+  background: #f6f8fa;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stats-level {
+  font-size: 11px;
+  color: #6a737d;
+}
+
+.stats-level strong {
+  font-size: 16px;
+  color: #0969da;
+  display: block;
+  margin-top: 2px;
+}
+
+.stats-count {
+  font-size: 11px;
+  color: #6a737d;
+  text-align: right;
+}
+
+.stats-count strong {
+  font-size: 14px;
+  color: #1f2328;
+  display: block;
+  margin-top: 2px;
+}
+
+.popup-footer {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #e1e4e8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  color: #0969da;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 0;
+}
+
+.link-button:hover {
+  text-decoration: underline;
+}
+
+.warning {
+  background: #fff8c5;
+  border: 1px solid #d4a72c;
+  border-radius: 8px;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  font-size: 12px;
+  color: #57606a;
+  line-height: 1.4;
+}

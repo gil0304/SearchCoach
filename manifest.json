@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Search Coach",
+  "version": "0.1.0",
+  "description": "Googleの検索ワードを読み取り、より良い検索ワードを提案して、検索の仕方そのものを教えてくれる拡張機能。",
+  "action": {
+    "default_popup": "src/popup/index.html",
+    "default_title": "Search Coach"
+  },
+  "options_page": "src/options/index.html",
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/search*", "https://www.google.co.jp/search*"],
+      "js": ["src/content/googleSearch.tsx"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://www.google.co.jp/*",
+    "https://api.openai.com/*"
+  ]
+}
